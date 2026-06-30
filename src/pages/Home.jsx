@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import { Link } from "react-router-dom";
 
-const API_KEY = "22c01bb51436c0dc7656cee642436276";
+const API_KEY = "7174e955691499f2cfdbf381c1829857";
 const BASE_URL = "https://api.themoviedb.org/3";
 
 export default function Home() {
@@ -19,26 +19,26 @@ export default function Home() {
 
   // 🔍 search movies
   const searchMovies = async (query) => {
-    const res = await fetch(`${BASE_URL}/search/movie?api_key=${API_KEY}&query=${query}`);
+    const res = await fetch(
+      `${BASE_URL}/search/movie?api_key=${API_KEY}&query=${query}`,
+    );
     const data = await res.json();
     setMovies(data.results || []);
   };
 
   // ⏱ debounce search
-  useEffect(() => {
-    const delay = setTimeout(() => {
-      if (search.trim()) searchMovies(search);
-      else fetchMovies();
-    }, 500);
+ useEffect(() => {
+  const delay = setTimeout(() => {
+    if (search.trim()) {
+      searchMovies(search);
+    } else {
+      fetchMovies();
+    }
+  }, 500);
 
-    return () => clearTimeout(delay);
-  }, [search]);
-
-  // ❤️ load favorites
-  useEffect(() => {
-    const saved = JSON.parse(localStorage.getItem("fav")) || [];
-    setFavorites(saved);
-  }, []);
+  return () => clearTimeout(delay);
+}, [search]);
+ 
 
   // ❤️ toggle favorite
   const toggleFav = (movie) => {
@@ -56,14 +56,11 @@ export default function Home() {
 
   return (
     <div className="bg-black min-h-screen text-white">
-
       <Navbar search={search} setSearch={setSearch} />
 
       <div className="max-w-6xl mx-auto p-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-
         {movies.map((movie) => (
           <div key={movie.id} className="bg-gray-900 rounded overflow-hidden">
-
             <Link to={`/movie/${movie.id}`}>
               <img
                 className="h-[240px] w-full object-cover hover:scale-105 transition duration-300"
@@ -91,10 +88,8 @@ export default function Home() {
                   : "🤍 Favorite"}
               </button>
             </div>
-
           </div>
         ))}
-
       </div>
     </div>
   );

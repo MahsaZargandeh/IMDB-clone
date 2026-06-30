@@ -1,10 +1,14 @@
 import ReactDOM from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
 import App from "./App";
+import { HashRouter } from "react-router-dom";
+import { FavoritesProvider } from "./context/FavoritesContext";
+
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
-    <App />
-  </BrowserRouter>
+  <HashRouter>
+    <FavoritesProvider>
+      <App />
+    </FavoritesProvider>
+  </HashRouter>,
 );

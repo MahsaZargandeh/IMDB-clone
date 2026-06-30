@@ -1,6 +1,7 @@
+
 const API_KEY = "YOUR_API_KEY";
 
-const BASE_URL = "22c01bb51436c0dc7656cee642436276";
+const BASE_URL = "7174e955691499f2cfdbf381c1829857";
 
 export const getPopularMovies = async () => {
   const res = await fetch(

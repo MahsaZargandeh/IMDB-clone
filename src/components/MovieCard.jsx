@@ -1,5 +1,9 @@
 import { Link } from "react-router-dom";
-
+import { motion } from "framer-motion";
+<motion.div
+  whileHover={{ scale: 1.05 }}
+  whileTap={{ scale: 0.95 }}
+></motion.div>
 function MovieCard({ movie }) {
   return (
     <Link to={`/movie/${movie.id}`}>
