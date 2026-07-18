@@ -1,16 +1,134 @@
-# React + Vite
+# 🎬 IMDb Clone - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern movie browsing application built with React and API integration.
 
-Currently, two official plugins are available:
+This project recreates a movie platform experience with dynamic content, reusable components and a responsive user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 Live Demo: Add your deployed link here
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+✅ Browse movies dynamically
+✅ API integration for movie data
+✅ Movie cards with detailed information
+✅ Search functionality
+✅ Responsive design for all devices
+✅ Reusable React components
+✅ Clean and modern UI
+✅ Dynamic content rendering
+
+---
+
+## 🛠️ Technologies
+
+* React.js
+* Vite
+* JavaScript (ES6+)
+* API Integration
+* React Router
+* CSS / Tailwind CSS
+* Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
+src
+│
+├── assets
+│   └── images
+│
+├── components
+│   ├── Navbar
+│   ├── MovieCard
+│   ├── Search
+│   └── Footer
+│
+├── pages
+│   ├── Home
+│   ├── MovieDetails
+│   └── SearchResults
+│
+├── services
+│   └── API
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_LINK
+```
+
+Go to project folder:
+
+```bash
+cd imdb-clone
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 API Configuration
+
+This project uses a movie API to fetch movie information.
+
+Create an API key and add it to your environment variables:
+
+```text
+VITE_API_KEY=your_api_key
+```
+
+---
+
+## 📚 Learning Goals
+
+Through this project I practiced:
+
+* Building React applications with API data
+* Creating reusable components
+* Managing dynamic content
+* Working with React Router
+* Building responsive layouts
+* Improving frontend architecture
+
+---
+
+## 👩‍💻 Author
+
+**Mahsa Zargandeh**
+
+Frontend Developer
+
+📧 Email:
+[m.zargandeh85@gmail.com](mailto:m.zargandeh85@gmail.com)
+
+💼 LinkedIn:
+https://www.linkedin.com/in/mahsa-zargandeh-99790436a/
+
+💻 GitHub:
+https://github.com/MahsaZargandeh
